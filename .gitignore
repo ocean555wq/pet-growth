@@ -1,0 +1,9 @@
+/target/
+/pet-growth-backend.jar
+/demo/*.apk
+/android-runtime/
+/data/
+/.idea/
+*.iml
+*.log
+.env
